@@ -319,7 +319,7 @@ improving operational workflows.
 
 If you have any questions about this project, would like to discuss the
 implementation, or are interested in collaborating on a similar solution, feel
-free to get in touch at [info@bymilad.com](mailto:info@bymilad.com)
+free to get in touch at [contact.miladd@gmail.com](mailto:contact.miladd@gmail.com)
 
 ---
 
